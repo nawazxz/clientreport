@@ -18,7 +18,7 @@ from ..model import Metric, Period, Section, Table
 from .base import Connector, ConnectorError, http_post_json
 
 _ENDPOINT = (
-    "https://googleads.googleapis.com/v18/customers/{cid}/googleAds:searchStream"
+    "https://googleads.googleapis.com/v26/customers/{cid}/googleAds:searchStream"
 )
 
 
